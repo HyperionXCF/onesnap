@@ -1,7 +1,8 @@
-# create snapshots of multiple tabs & restore them with ease with onesnap !
-# features
-## keyboard shortcut
+### create snapshots of multiple tabs & restore them with ease with onesnap !
+
+### keyboard shortcut
 - ctrl+shift+s to capture a snap of currently open tabs in your browser
 - all of your tabsnaps will show up in the extension UI
-## manage & organize 
-## selectively restore tabs from a snapshot 
+### manage & organize 
+![main](./screenshots/image.png)
+### selectively restore tabs from a snapshot 
